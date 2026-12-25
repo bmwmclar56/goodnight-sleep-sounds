@@ -170,7 +170,7 @@ const I18N = {
     title: "Goodnight — 眠りのサウンド",
     sub: "お子さんがすっと眠れるように、やさしい音を。",
     breathe: "呼吸",
-    breathLead: "<strong>音をタップすると再生します。</strong><br>お好みでいくつでも重ねられます。シィー・雨・海・扇風機は実際の録音です。タイマーでゆっくり音量を下げます。",
+    breathLead: "<strong>音をタップすると再生します。</strong><br>お好みでいくつでも重ねられます。しーっ・雨・海・扇風機は実際の録音です。タイマーでゆっくり音量を下げます。",
     hPresets: "おやすみプリセット", hSounds: "サウンド", hTimer: "スリープタイマー",
     countdownOff: "タイマーはオフです — 音は止めるまで流れ続けます。",
     countdownSet: mins => `${mins} のタイマーをセットしました — 音を再生すると開始します。`,
@@ -179,13 +179,13 @@ const I18N = {
     playing: "再生中", tap: "タップ", real: "本物", volume: name => `${name} の音量`,
     presetsAria: "おやすみプリセット", timersAria: "スリープタイマー",
     timerLabel: mins => ({0:"切",15:"15分",30:"30分",45:"45分",60:"1時間",90:"90分",120:"2時間"})[mins],
-    note: "7つの音すべて、眠るための音量に調整された本物の録音です：雨（テント）、海（ビーチ）、扇風機 — Internet Archive の <code>GenreFan — Relaxing Sounds</code> から42秒のループを切り出して調整。シィー — SoundBible の本物の人の「シィー」を、静かな間を挟んでループ。心臓の鼓動 — SoundBible の本物の録音。ホワイトノイズとピンクノイズ — 音声ファイルとして作られたノイズループで、他の音と同じ再生方法を使います。<br> アプリのように使うには：iPhone は <code>シェア → ホーム画面に追加</code>、Android はブラウザのメニューから <code>ホーム画面に追加</code>。",
+    note: "7つの音すべて、眠るための音量に調整された本物の録音です：雨（テント）、海（ビーチ）、扇風機 — Internet Archive の <code>GenreFan — Relaxing Sounds</code> から42秒のループを切り出して調整。しーっ — SoundBible の本物の人の「しーっ」を、静かな間を挟んでループ。心臓の鼓動 — SoundBible の本物の録音。ホワイトノイズとピンクノイズ — 音声ファイルとして作られたノイズループで、他の音と同じ再生方法を使います。<br> アプリのように使うには：iPhone は <code>シェア → ホーム画面に追加</code>、Android はブラウザのメニューから <code>ホーム画面に追加</code>。",
     sounds: {
-      shh: ["シィー", "本物の「シィー」、静かにループ"], white: ["ホワイトノイズ", "均一で安定したヒスノイズ"],
+      shh: ["しーっ", "本物の「しーっ」、静かにループ"], white: ["ホワイトノイズ", "均一で安定したヒスノイズ"],
       pink: ["ピンクノイズ", "少し柔らかい、バランスの取れたノイズ"], heartbeat: ["心臓の鼓動", "柔らかく安定した心拍"],
       rain: ["雨", "テントに降る本物の雨"], ocean: ["海", "本物の波の音"], fan: ["扇風機", "本物の静かな扇風機"]
     },
-    presets: { "shh-white": "シィー + ホワイトノイズ", rainy: "雨の夜", ocean: "海のそよ風", quiet: "静かな部屋" }
+    presets: { "shh-white": "しーっ + ホワイトノイズ", rainy: "雨の夜", ocean: "海のそよ風", quiet: "静かな部屋" }
   }
 };
 let lang = localStorage.getItem("goodnight-lang") || ((navigator.language||"en").toLowerCase().startsWith("ja") ? "ja" : "en");
